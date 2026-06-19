@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Marks</title>
+
+    <link rel="stylesheet" href="../static/css/enter_marks.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="marks-card">
+
+            <h1>Enter Student Marks</h1>
+
+            <input
+                type="text"
+                id="enrollmentNumber"
+                placeholder="Enrollment Number">
+
+            <select id="semester">
+
+                <option value="">Select Semester</option>
+
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+
+            </select>
+
+            <div id="subjectContainer">
+
+            </div>
+
+            <button id="generateSubjectsButton">
+                Load Subjects
+            </button>
+
+            <button id="calculateButton">
+                Calculate Result
+            </button>
+
+            <div class="result-box">
+
+                <p id="totalMarks"></p>
+                <p id="averageMarks"></p>
+                <p id="percentage"></p>
+                <p id="sgpa"></p>
+
+            </div>
+
+            <button id="saveButton">
+                Save Result
+            </button>
+
+            <button id="backButton">
+                Back
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../static/js/enter_marks.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+
+    <link rel="stylesheet" href="../static/css/add_student.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <div class="form-card">
+
+            <h1>Add Student</h1>
+
+            <input
+                type="text"
+                id="studentName"
+                name="studentName"
+                placeholder="Student Name">
+
+            <input
+                type="text"
+                id="enrollmentNumber"
+                name="enrollmentNumber"
+                placeholder="Enrollment Number">
+            <input
+                type="text"
+                id="department"
+                name="department"
+                placeholder="Department">
+
+            <select id="semester" name="semester">
+
+                <option value="">Select Semester</option>
+
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+
+            </select>
+
+            <input
+                type="password"
+                id="studentPassword"
+                name="studentPassword"
+                placeholder="Password">
+
+            <p id="message"></p>
+
+            <button id="saveButton">
+                Save Student
+            </button>
+
+            <button id="backButton">
+                Back
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../static/js/add_student.js"></script>
+
+</body>
+
+</html>

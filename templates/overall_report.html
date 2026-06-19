@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Overall Academic Progress</title>
+
+    <link rel="stylesheet"
+          href="../static/css/overall_report.css">
+
+</head>
+
+<body>
+
+    <div class="report-container">
+
+        <h1>
+            Overall Academic Progress
+        </h1>
+
+        <input
+            type="text"
+            id="enrollmentNumber"
+            placeholder="Enter Enrollment Number">
+
+        <button id="loadReportButton">
+
+            Load Report
+
+        </button>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Semester
+                    </th>
+
+                    <th>
+                        SGPA
+                    </th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="sgpaTableBody">
+
+            </tbody>
+
+        </table>
+
+        <div class="summary-box">
+
+            <p id="highestSgpa">
+
+                Highest SGPA :
+
+            </p>
+
+            <p id="averageSgpa">
+
+                Average SGPA :
+
+            </p>
+
+            <p id="cgpa">
+
+                CGPA :
+
+            </p>
+
+        </div>
+
+        <div class="chart-box">
+
+            <h2>
+
+                Academic Growth Trend
+
+            </h2>
+
+            <canvas id="performanceChart">
+
+            </canvas>
+
+        </div>
+
+        <button id="backButton">
+
+            Back
+
+        </button>
+
+    </div>
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="../static/js/overall_report.js"></script>
+
+</body>
+
+</html>

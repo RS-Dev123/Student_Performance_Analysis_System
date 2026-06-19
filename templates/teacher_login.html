@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Login</title>
+
+    <link rel="stylesheet" href="../static/css/teacher_login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <img src="../static/images/teacher.png"
+                 alt="Teacher"
+                 class="teacher-image">
+
+            <h1>Teacher Login</h1>
+
+            <p class="welcome-text">
+                Welcome Back Teacher
+            </p>
+
+            <input
+                type="email"
+                id="teacherEmail"
+                placeholder="Enter Email Address">
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="teacherPassword"
+                    placeholder="Enter Password">
+
+                <button id="showPasswordButton">
+                    Show
+                </button>
+
+            </div>
+
+            <p id="errorMessage"></p>
+
+            <button id="loginButton">
+                Login
+            </button>
+
+            <button id="backButton">
+                Back
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="../static/js/teacher_login.js"></script>
+
+</body>
+
+</html>

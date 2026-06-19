@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Semester Report</title>
+
+    <link rel="stylesheet"
+          href="../static/css/semester_report.css">
+
+</head>
+
+<body>
+
+    <div class="report-container">
+
+        <h1>
+            Semester Academic Report
+        </h1>
+
+        <input
+            type="text"
+            id="enrollmentNumber"
+            placeholder="Enter Enrollment Number">
+
+        <select id="semesterSelect">
+
+            <option value="">
+                Select Semester
+            </option>
+
+            <option value="1">Semester 1</option>
+            <option value="2">Semester 2</option>
+            <option value="3">Semester 3</option>
+            <option value="4">Semester 4</option>
+            <option value="5">Semester 5</option>
+            <option value="6">Semester 6</option>
+            <option value="7">Semester 7</option>
+            <option value="8">Semester 8</option>
+
+        </select>
+
+        <button id="loadReportButton">
+
+            Load Report
+
+        </button>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Subject
+                    </th>
+
+                    <th>
+                        Marks
+                    </th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="marksTableBody">
+
+            </tbody>
+
+        </table>
+
+        <div class="result-box">
+
+            <p id="totalMarks">
+
+                Total Marks :
+
+            </p>
+
+            <p id="percentage">
+
+                Percentage :
+
+            </p>
+
+            <p id="sgpa">
+
+                SGPA :
+
+            </p>
+
+        </div>
+
+        <div class="chart-box">
+
+            <h2>
+
+                Subject Wise Performance
+
+            </h2>
+
+            <canvas id="semesterPieChart">
+
+            </canvas>
+
+        </div>
+
+        <button id="backButton">
+
+            Back
+
+        </button>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="../static/js/semester_report.js"></script>
+
+</body>
+
+</html>

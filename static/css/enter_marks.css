@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    background:#f8fafc;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.marks-card{
+
+    width:700px;
+    max-width:95%;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+
+    text-align:center;
+
+    color:#1e40af;
+
+    margin-bottom:25px;
+}
+
+input,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:2px solid #dbeafe;
+
+    border-radius:10px;
+}
+
+.subject-input{
+
+    margin-bottom:12px;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+#generateSubjectsButton{
+
+    background:#f59e0b;
+    color:white;
+}
+
+#calculateButton{
+
+    background:#1e40af;
+    color:white;
+}
+
+#saveButton{
+
+    background:#16a34a;
+    color:white;
+}
+
+#backButton{
+
+    background:#64748b;
+    color:white;
+}
+
+.result-box{
+
+    margin-top:20px;
+
+    padding:15px;
+
+    background:#f1f5f9;
+
+    border-radius:10px;
+}
+
+.result-box p{
+
+    margin:8px 0;
+
+    font-weight:bold;
+}

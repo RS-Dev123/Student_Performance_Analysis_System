@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics Dashboard</title>
+
+    <link rel="stylesheet"
+          href="../static/css/analytics_dashboard.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Student Analytics Dashboard
+        </h1>
+
+        <input
+            type="text"
+            id="enrollmentNumber"
+            placeholder="Enter Enrollment Number">
+
+        <button id="analyzeButton">
+
+            Generate Analytics
+
+        </button>
+
+        <div class="stats-box">
+
+            <p id="highestSgpa"></p>
+
+            <p id="lowestSgpa"></p>
+
+            <p id="averageSgpa"></p>
+
+            <p id="medianSgpa"></p>
+
+            <p id="stdDeviation"></p>
+
+            <p id="cgpa"></p>
+
+        </div>
+
+        <div class="chart-box">
+
+            <h2>
+                Analytics Graph
+            </h2>
+
+            <img
+                id="analyticsChart"
+                src=""
+                alt="Analytics Chart">
+
+        </div>
+
+        <button id="backButton">
+
+            Back
+
+        </button>
+
+    </div>
+
+    <script src="../static/js/analytics_dashboard.js"></script>
+
+</body>
+
+</html>

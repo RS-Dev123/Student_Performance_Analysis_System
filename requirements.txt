@@ -1,0 +1,6 @@
+Flask
+mysql-connector-python
+numpy
+pandas
+matplotlib
+gunicorn

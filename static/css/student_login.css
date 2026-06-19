@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #1e40af,
+    #2563eb,
+    #f59e0b
+    );
+}
+
+.login-card{
+
+    width:420px;
+    max-width:95%;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+    animation:fadeIn 1s;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.student-image{
+
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #f59e0b;
+
+    margin-bottom:15px;
+}
+
+h1{
+
+    color:#1e40af;
+
+    margin-bottom:10px;
+}
+
+.welcome-text{
+
+    color:#64748b;
+
+    margin-bottom:25px;
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:2px solid #dbeafe;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+.password-box{
+
+    display:flex;
+    gap:10px;
+}
+
+.password-box input{
+
+    flex:1;
+}
+
+.password-box button{
+
+    padding:12px;
+
+    border:none;
+
+    background:#f59e0b;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+#loginButton{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    background:#1e40af;
+
+    color:white;
+
+    font-size:16px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin-top:10px;
+}
+
+#loginButton:hover{
+
+    background:#1d4ed8;
+}
+
+#backButton{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    background:#64748b;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin-top:10px;
+}
+
+#errorMessage{
+
+    color:red;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+}

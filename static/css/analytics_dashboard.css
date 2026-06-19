@@ -1,0 +1,187 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:Arial, sans-serif;
+
+}
+
+body{
+
+    background:#f4f7fc;
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+.container{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+h1{
+
+    text-align:center;
+
+    color:#2d4bb8;
+
+    margin-bottom:25px;
+
+}
+
+#enrollmentNumber{
+
+    width:100%;
+
+    padding:15px;
+
+    border:2px solid #d6e4ff;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+#enrollmentNumber:focus{
+
+    border-color:#2d4bb8;
+
+}
+
+#analyzeButton{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2d4bb8;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    margin-bottom:25px;
+
+}
+
+#analyzeButton:hover{
+
+    opacity:0.9;
+
+}
+
+.stats-box{
+
+    background:#f8faff;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+}
+
+.stats-box p{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    margin:12px 0;
+
+    color:#333;
+
+}
+
+.chart-box{
+
+    background:#f8faff;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}
+
+.chart-box h2{
+
+    color:#2d4bb8;
+
+    margin-bottom:20px;
+
+}
+
+#analyticsChart{
+
+    width:100%;
+
+    max-width:900px;
+
+    min-height:300px;
+
+    border-radius:10px;
+
+}
+
+#backButton{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#555;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+#backButton:hover{
+
+    background:#333;
+
+}
